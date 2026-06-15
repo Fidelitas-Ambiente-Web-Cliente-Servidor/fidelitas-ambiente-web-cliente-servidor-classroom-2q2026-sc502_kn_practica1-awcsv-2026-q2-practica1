@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profesores | Academia Auratec</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Enlace al CSS específico de la página de profesores -->
+    <link rel="stylesheet" href="css/profesores.css">
+</head>
+<body>
+
+    <!-- Encabezado principal con el menú de navegación -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>Academia Auratec</h1>
+            </div>
+
+            <!-- Menú con enlaces a las páginas del sitio -->
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="cursos.html">Cursos</a></li>
+                <li><a href="profesores.html" class="activo">Profesores</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Sección inicial de la página -->
+        <section class="profesores-header">
+            <h2>Equipo de Profesores</h2>
+            <p>
+                En Academia Auratec contamos con un equipo de profesionales capacitados,
+                comprometidos con la enseñanza y el desarrollo de habilidades tecnológicas
+                en nuestros estudiantes.
+            </p>
+        </section>
+
+        <!-- 
+            En esta sección se van a mostrar las tarjetas de profesores.
+            Las tarjetas no están escritas aquí porque se van a crear desde JavaScript.
+        -->
+        <section id="contenedorProfesores" class="profesores-contenedor"></section>
+
+        <!-- Sección de misión y visión de la academia -->
+        <section class="mision-vision">
+            <div class="bloque-info">
+                <h3>Misión</h3>
+                <p>
+                    Formar estudiantes capaces de desarrollar habilidades tecnológicas mediante
+                    una educación práctica, accesible y actualizada, fortaleciendo su creatividad,
+                    pensamiento lógico y capacidad para resolver problemas.
+                </p>
+            </div>
+
+            <div class="bloque-info">
+                <h3>Visión</h3>
+                <p>
+                    Ser una academia reconocida por impulsar el aprendizaje tecnológico de calidad,
+                    preparando a los estudiantes para enfrentar los retos del mundo digital y
+                    contribuir positivamente en su entorno profesional.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 
+        Modal para mostrar la información completa del profesor.
+        Este modal se va a abrir cuando el usuario haga clic sobre una tarjeta.
+    -->
+    <div id="modalProfesor" class="modal-profesor">
+        <div class="modal-contenido">
+
+            <!-- Botón para cerrar el modal -->
+            <button id="btnCerrarModal" class="btn-cerrar">&times;</button>
+
+            <!-- Imagen del profesor seleccionada desde JavaScript -->
+            <img id="modalFoto" src="" alt="Foto del profesor" class="modal-foto">
+
+            <!-- Información del profesor que se llena desde JavaScript -->
+            <h2 id="modalNombre"></h2>
+            <h3 id="modalEspecialidad"></h3>
+            <p id="modalDescripcion"></p>
+
+            <!-- Detalles adicionales del profesor -->
+            <div class="modal-detalle">
+                <p><strong>Correo:</strong> <span id="modalCorreo"></span></p>
+
+                <p><strong>Cursos que imparte:</strong></p>
+                <ul id="modalCursos"></ul>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Pie de página del sitio -->
+    <footer>
+        <div class="footer-contenido">
+            <p>&copy; 2026 Academia Auratec. Todos los derechos reservados.</p>
+            <p>Redes sociales: Facebook | Instagram | LinkedIn</p>
+            <p>Proyecto académico - Ambiente Web Cliente Servidor</p>
+        </div>
+    </footer>
+
+    
+    <script src="js/profesores.js"></script>
+
+</body>
+</html>
